@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_desc">Lets your Termux Moon AI read the screen and tap/type in apps when you tell it to. Local only, no internet.</string>
+</resources>

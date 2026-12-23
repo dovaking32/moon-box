@@ -1,0 +1,8 @@
+*.apk
+*.gguf
+*.keystore
+*.idsig
+out/
+gen/
+obj/
+__pycache__/
